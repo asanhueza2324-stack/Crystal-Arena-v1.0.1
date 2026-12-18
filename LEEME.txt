@@ -1,0 +1,5 @@
+Crystal Arena v1.0.1
+- Windows: py -3.12 menu.py
+- Android: sube esta carpeta a GitHub, pestana Actions > "Compilar APK" > Run workflow.
+- Sprites: assets/sprites/<id>.png (croconaw, quilava, bayleef, umbreon, master_yi, garen, dark_knight, elf, dark_lord).
+  Si falta uno, el juego dibuja un cuadro de color.
